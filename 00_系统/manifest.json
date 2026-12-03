@@ -1,0 +1,106 @@
+{
+  "schema": "script-studio.capability-registry/v1",
+  "name": "短剧创作能力系统",
+  "version": "1.0.0",
+  "updated": "2026-12-03",
+  "root": "..",
+  "conventions": {
+    "module_id": "C{2位数字}",
+    "rule_id": "C{模块号}-R{2位序号}",
+    "version": "semver",
+    "evidence": "必须写明 项目/集数/结果"
+  },
+  "capabilities": [
+    {
+      "id": "C01",
+      "name": "叙事结构与分集",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["结构", "分集", "单元剧", "付费点"],
+      "inputs": ["题材", "平台", "目标集数"],
+      "outputs": ["80集结构表", "单集90秒结构", "单元配比"],
+      "depends": [],
+      "path": "10_能力/C01_叙事结构/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C02",
+      "name": "钩子与节奏",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["钩子", "节奏", "前3秒", "付费卡点"],
+      "inputs": ["单集事件", "上一集结尾"],
+      "outputs": ["单集钩子", "钩子类型标注"],
+      "depends": ["C01"],
+      "path": "10_能力/C02_钩子与节奏/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C03",
+      "name": "人物与关系",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["人物", "关系", "台词", "弧线"],
+      "inputs": ["题材", "人物的欲望与伤口"],
+      "outputs": ["人物小传", "关系张力表", "弧线台阶"],
+      "depends": [],
+      "path": "10_能力/C03_人物与关系/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C04",
+      "name": "服化道",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["服化道", "色彩", "道具", "执念物"],
+      "inputs": ["人物小传", "场景清单", "预算等级"],
+      "outputs": ["人物造型表", "执念物清单", "色彩脚本"],
+      "depends": ["C03"],
+      "path": "10_能力/C04_服化道/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C05",
+      "name": "AI 可拍性",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["AI", "镜头", "竖屏", "一致性"],
+      "inputs": ["场景描述", "人物数量", "关键动作"],
+      "outputs": ["镜头预算", "高危镜头清单", "提示词"],
+      "depends": [],
+      "path": "10_能力/C05_AI可拍性/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C06",
+      "name": "审核与评分",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L2",
+      "tags": ["审核", "评分", "合规", "返工"],
+      "inputs": ["剧本稿", "项目卡"],
+      "outputs": ["审核报告", "修改清单", "分级结论"],
+      "depends": ["C02"],
+      "path": "10_能力/C06_审核评分/CAPABILITY.md",
+      "used_in": ["零点四十七"]
+    },
+    {
+      "id": "C07",
+      "name": "选题与立项",
+      "version": "1.0.0",
+      "status": "stable",
+      "maturity": "L1",
+      "tags": ["选题", "立项", "赛道", "商业"],
+      "inputs": ["一句话创意", "目标平台"],
+      "outputs": ["选题卡", "立项判断", "风险评级"],
+      "depends": ["C01", "C05"],
+      "path": "10_能力/C07_选题立项/CAPABILITY.md",
+      "used_in": ["选题池"]
+    }
+  ]
+}
