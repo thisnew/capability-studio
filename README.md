@@ -2,6 +2,8 @@
 
 > 编剧 / 导演 / 审核三合一。长期项目：用户给「剧本范畴」，我按能力系统产出与把关。
 > 核心不是写过什么，而是**能力可带走、可复用、可升级**。
+>
+> **远程仓库**：`thisnew/capability-studio`（private）　<https://github.com/thisnew/capability-studio>
 
 ---
 
